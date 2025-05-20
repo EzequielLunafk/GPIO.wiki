@@ -1,0 +1,1 @@
+comparación de los resultados esperados con los que se obtienen, definición de errores en la medición y su calibración, condiciones del experimento
