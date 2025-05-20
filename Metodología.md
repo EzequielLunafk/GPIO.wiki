@@ -1,0 +1,1 @@
+como se va a diseñar la solución propuesta, cuáles son las entradas y las salidas, las condiciones de operación del experimento
