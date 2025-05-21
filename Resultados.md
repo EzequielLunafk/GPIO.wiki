@@ -12,4 +12,4 @@ Resultado final
 
 https://drive.google.com/file/d/1EnJncARsJhUhqzLx5pc1v1tCQnPEMUbH/view?usp=sharing
 
-link de video
+link de video del funcionamiento
