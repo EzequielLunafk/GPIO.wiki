@@ -13,4 +13,6 @@ Si no está instalada la librería en la Raspberry Pi, se instala con el siguien
 
 7. Se llama a la función `main()` al final del código. 
 
-8. Para el circuito, en el caso de un display de cátodo común, se alimentan los dos pines GND con resistencias de 220Ω las cuales están conectadas a la tierra de la protoboard. Los demás pines se utiliza jumpers macho hembra los cuales 
+8. Para el circuito, en el caso de un display de cátodo común, se alimentan los dos pines GND con resistencias de 220Ω las cuales están conectadas a la tierra de la protoboard. Los demás pines se utiliza jumpers macho-hembra los cuales la parte macho se conecta al pin del display y la parte hembra va conectado al respectivo pin GPIO de la Raspberry Pi. 
+
+9. Dentro de la terminal de la Raspberry Pi, se escribe el comando `python nombre_del_archivo.py` para ejecutar el programa y ver los resultados. 
