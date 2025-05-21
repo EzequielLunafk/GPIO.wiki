@@ -9,3 +9,7 @@ Display de 7 segmentos
 <img width="536" alt="Image" src="https://github.com/user-attachments/assets/00c06bc0-175d-46a6-b886-e3e7b8b47a34" />
 
 Resultado final
+
+https://drive.google.com/file/d/1EnJncARsJhUhqzLx5pc1v1tCQnPEMUbH/view?usp=sharing
+
+link de video
