@@ -1,4 +1,4 @@
-Para esta parte logramos el resultado esperado, aunque recomendamos verificar la orientación de displáy de 7 segmentos, debido a que si no observas como se instala correctamente este no arrojara la secuencia de números correctamente, y no se lograra el resultado.
+Logramos el resultado esperado, aunque recomendamos verificar la orientación de displáy de 7 segmentos, debido a que si no observas como se instala correctamente este no arrojara la secuencia de números correctamente, y no se lograra el resultado.
 Por otra parte se muy observadores si el displáy es de catodo común o de ánodo común.
 Finalmente la verificación de que cada pin este conectado de manera correcta y en el lugar adecuado es algo fundamental, nosotros recomendamos utilizar los últimos pines debido a su facilidad a la hora de manejarlo con la Raspberry y esto hara que se obtenga el resultado esperado del proyecto.
 
